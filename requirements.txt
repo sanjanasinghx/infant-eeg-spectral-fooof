@@ -1,0 +1,8 @@
+mne>=1.5
+mne-icalabel
+fooof>=1.1
+pingouin>=0.5
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+jupyter
